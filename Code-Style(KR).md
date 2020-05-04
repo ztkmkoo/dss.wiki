@@ -19,3 +19,70 @@
     - UTF-8
 2. 들여쓰기
     - tab
+3. 중괄호
+    - K&R 스타일 사용
+    ``` java
+    int age = 10;
+    if(age > 10) {
+        for(int i = 0; i < 10; i++) {
+            age++;
+        }
+    }
+    ```
+    - 짧은 코드라도 중괄호를 생략하지 않음
+    ``` java
+    int age = 18;
+    if(age <= 10) {
+        return;
+    }
+    ```
+4. 클래스 맴버 정렬 순서
+    - 변수 > 생성자 > 함수 순서로 정렬한다.
+``` java
+public class Test {
+    // variables
+    public static final String DEFAULT_NAME = "KEBRON";
+    private static final int MAX_NUM = 100;
+
+    private final String name;
+
+    // constructors
+    public Test(String name) {
+        this.name = name;
+    }
+
+    // methods
+    public void do() {
+        doItPrivate();
+    }
+
+    private void doItPrivate() {
+        // do sth
+    }
+}
+```
+
+### 네이밍
+
+1. 클래스 및 인터페이스 명
+    - 파스칼 표기법
+    ``` java
+    public class TestObject {
+        // ~~~
+    }
+    ```
+2. 패키지명
+    - 소문자만 사용
+    - 명사만 사용
+    - 복합 단어 사용하지 않음
+    - 숫자 사용하지 않음
+3. 맴버 변수, 함수 등
+    - 카멜 표기법
+    - 상수등은 대문자를 활용한 스네이크 표기법(단, logger 는 예외)
+    ``` java
+    public class Apple {
+        private static final Logger log = LoggerFactory.getLogger(Apple.class);
+        private static final int MAX_NUM = 100;
+        private int numberCount;
+    }
+    ```

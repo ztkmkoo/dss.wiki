@@ -1,5 +1,5 @@
 Welcome to the dss wiki!
-## Wiki Index
+## Index
 1. Project
     1. Project Introduction
     2. Project Structure

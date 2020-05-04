@@ -1,10 +1,9 @@
 Welcome to the dss wiki!
 ## Index
 1. Project
-    1. Project Introduction
-    2. Project Structure
-    3. Project Milestone
-    4. Code Style
+    - Project Structure
+    - Project Milestone
+    - Code Style
 2. Tutorial
 
 ## Other Languages

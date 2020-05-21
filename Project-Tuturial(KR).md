@@ -1,15 +1,13 @@
-## 빌드하기
+## 시작하기
 
-### 사전 준비
+### setup
 
-- git
-- maven
+1. Maven
 
-### 빌드하기
-
-``` bash
-git clone https://github.com/ztkmkoo/dss.git
-mvn install
+``` xml
+<dependency>
+    <groupId>io.github.ztkmkoo</groupId>
+    <artifactId>dss-server</artifactId>
+    <version>0.0.2</version>
+</dependency>
 ```
-
-## 실행하기

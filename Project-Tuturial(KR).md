@@ -1,10 +1,10 @@
 ## 시작하기
 
-### setup
+### 1.setup
 
 자신의 빌드툴에 따라서 아래와 같이 설정합니다.
 
-1. Maven dependency
+1.1. Maven dependency
 
 ``` xml
 <dependency>
@@ -14,17 +14,17 @@
 </dependency>
 ```
 
-2. Gradle dependency
+1.2. Gradle dependency
 
 ``` groovy
 compile group: 'io.github.ztkmkoo', name: 'dss-server', version: '0.0.2'
 ```
 
-### start
+### 2.start
+
+2.1. start server
 
 빠르게 서버를 실행해봅니다.
-
-1. start server
 
 code:
 ``` java

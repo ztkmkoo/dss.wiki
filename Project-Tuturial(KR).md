@@ -126,3 +126,32 @@ public class YourService implements DssRestActorService {
     }
 }
 ```
+
+2.2.2 서버에 서비스 추가하기
+
+``` java
+public class Application {
+
+    public static void main(String[] args) throws InterruptedException {
+        DssRestServer dssRestServer = new DssRestServer("127.0.0.1", 8181);
+
+        dssRestServer
+                .addDssRestService(new MyService())
+                .addDssRestService(new YourService());
+        dssRestServer.start();
+    }
+}
+```
+
+실행 로그:
+```
+2020-05-22 01:11:22 [INFO ] [DssRestServer.java]start(50) : Create actor system: akka://system
+2020-05-22 01:11:22 [INFO ] [DssRestChannelInitializer.java]dssRestChannelInitializer(108) : Setup dssRestChannelInitializer
+2020-05-22 01:11:22 [INFO ] [DssRestChannelInitializer.java]newAllocatedDssRestHandler(150) : freeHandlerQueue is empty. try to initialize new one: rest-handler-1
+2020-05-22 01:11:22 [INFO ] [DssRestChannelInitializer.java]newAllocatedDssRestHandler(150) : freeHandlerQueue is empty. try to initialize new one: rest-handler-2
+2020-05-22 01:11:22 [INFO ] [DssRestPathResolver.java]lambda$null$0(62) : Add mapping POST /your/service to yourService
+2020-05-22 01:11:22 [INFO ] [DssRestPathResolver.java]lambda$null$0(62) : Add mapping GET /my/service to myService
+2020-05-22 01:11:22 [INFO ] [AbstractInternalLogger.java]log(148) : [id: 0x127621ce] REGISTERED
+2020-05-22 01:11:22 [INFO ] [AbstractInternalLogger.java]log(148) : [id: 0x127621ce] BIND: /127.0.0.1:8181
+2020-05-22 01:11:22 [INFO ] [AbstractInternalLogger.java]log(148) : [id: 0x127621ce, L:/127.0.0.1:8181] ACTIVE
+```

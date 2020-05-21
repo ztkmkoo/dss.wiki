@@ -5,6 +5,8 @@
 - git
 - maven
 
+### 빌드하기
+
 ``` bash
 git clone https://github.com/ztkmkoo/dss.git
 mvn install

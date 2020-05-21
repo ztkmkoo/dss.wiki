@@ -158,3 +158,17 @@ public class Application {
 
 2.2.3 test
 
+request:
+``` json
+## GET http://127.0.0.1:8181/my/service
+{
+    "name" : "Kebron"
+}
+```
+
+response:
+``` json
+{
+    "result" : "My service is Kebron service"
+}
+```

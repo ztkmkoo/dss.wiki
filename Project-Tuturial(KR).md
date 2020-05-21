@@ -28,15 +28,6 @@ compile group: 'io.github.ztkmkoo', name: 'dss-server', version: '0.0.2'
 
 code:
 ``` java
-package org.example.example;
-
-import com.ztkmkoo.dss.server.rest.DssRestServer;
-
-/**
- * Project: dss-server-example
- * Created by: @ztkmkoo(ztkmkoo@gmail.com)
- * Date: 20. 5. 22. 오전 12:50
- */
 public class Application {
 
     public static void main(String[] args) throws InterruptedException {
@@ -94,6 +85,39 @@ public class MyService implements DssRestActorService {
         final String myName = commandRequest.getContent();
         final MyServiceResponse response = new MyServiceResponse();
         response.setResult("My service is " + myName + " service");
+        return response;
+    }
+}
+```
+
+b. yourService 생성
+
+``` java
+public class YourService implements DssRestActorService {
+    public String getName() {
+        return "yourService";
+    }
+
+    public String getPath() {
+        return "/your/service";
+    }
+
+    public DssRestMethodType getMethodType() {
+        return DssRestMethodType.POST;
+    }
+
+    public DssRestContentInfo getConsume() {
+        return DssRestContentInfo.APPLICATION_JSON_UTF8;
+    }
+
+    public DssRestContentInfo getProduce() {
+        return DssRestContentInfo.APPLICATION_JSON_UTF8;
+    }
+
+    public DssRestServiceResponse handling(DssRestServiceActorCommandRequest commandRequest) {
+        final String yourName = commandRequest.getContent();
+        final MyServiceResponse response = new MyServiceResponse();
+        response.setResult("Your service is " + yourName + " service");
         return response;
     }
 }

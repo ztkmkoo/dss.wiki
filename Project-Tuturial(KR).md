@@ -57,7 +57,11 @@ Escape character is '^]'.
 
 2.2 서비스 추가하기
 
-a. myService 생성
+2.2.1 서비스 클래스 생성
+
+서비스를 처리할 클래스를 생성합니다.
+
+2.2.1.a myService 생성
 
 ``` java
 public class MyService implements DssRestActorService {
@@ -90,7 +94,7 @@ public class MyService implements DssRestActorService {
 }
 ```
 
-b. yourService 생성
+2.2.1.b. yourService 생성
 
 ``` java
 public class YourService implements DssRestActorService {

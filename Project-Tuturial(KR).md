@@ -22,6 +22,8 @@ compile group: 'io.github.ztkmkoo', name: 'dss-server', version: '0.0.2'
 
 ### start
 
+빠르게 서버를 실행해봅니다.
+
 1. start server
 
 code:

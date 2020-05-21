@@ -63,3 +63,38 @@ Trying 127.0.0.1...
 Connected to 127.0.0.1.
 Escape character is '^]'.
 ```
+
+2.2 서비스 추가하기
+
+a. myService 생성
+
+``` java
+public class MyService implements DssRestActorService {
+    public String getName() {
+        return "myService";
+    }
+
+    public String getPath() {
+        return "/my/service";
+    }
+
+    public DssRestMethodType getMethodType() {
+        return DssRestMethodType.GET;
+    }
+
+    public DssRestContentInfo getConsume() {
+        return DssRestContentInfo.APPLICATION_JSON_UTF8;
+    }
+
+    public DssRestContentInfo getProduce() {
+        return DssRestContentInfo.APPLICATION_JSON_UTF8;
+    }
+
+    public DssRestServiceResponse handling(DssRestServiceActorCommandRequest commandRequest) {
+        final String myName = commandRequest.getContent();
+        final MyServiceResponse response = new MyServiceResponse();
+        response.setResult("My service is " + myName + " service");
+        return response;
+    }
+}
+```

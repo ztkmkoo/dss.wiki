@@ -53,3 +53,11 @@ INFO: [id: 0xaa1547e9] BIND: /127.0.0.1:8181
 May 22, 2020 12:52:48 AM io.netty.handler.logging.LoggingHandler channelActive
 INFO: [id: 0xaa1547e9, L:/127.0.0.1:8181] ACTIVE
 ```
+
+telnet test:
+``` bash
+kebron@kebron-14Z970-GA5HK:~$ telnet 127.0.0.1 8181
+Trying 127.0.0.1...
+Connected to 127.0.0.1.
+Escape character is '^]'.
+```

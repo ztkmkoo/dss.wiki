@@ -10,14 +10,14 @@
 <dependency>
     <groupId>io.github.ztkmkoo</groupId>
     <artifactId>dss-server</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.3</version>
 </dependency>
 ```
 
 1.2. Gradle dependency
 
 ``` groovy
-compile group: 'io.github.ztkmkoo', name: 'dss-server', version: '0.0.2'
+compile group: 'io.github.ztkmkoo', name: 'dss-server', version: '0.0.3'
 ```
 
 ### 2.start

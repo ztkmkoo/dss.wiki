@@ -10,7 +10,7 @@
 <dependency>
     <groupId>io.github.ztkmkoo</groupId>
     <artifactId>dss-server</artifactId>
-    <version>0.0.3</version>
+    <version>0.4.3</version>
 </dependency>
 ```
 

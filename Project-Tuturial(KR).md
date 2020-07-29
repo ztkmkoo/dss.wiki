@@ -17,7 +17,7 @@
 1.2. Gradle dependency
 
 ``` groovy
-compile group: 'io.github.ztkmkoo', name: 'dss-server', version: '0.0.3'
+compile group: 'io.github.ztkmkoo', name: 'dss-server', version: '0.4.3'
 ```
 
 ### 2.start

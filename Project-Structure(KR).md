@@ -1,2 +1,2 @@
 dss
-[images/structure.png]
+[[images/structure.png]]

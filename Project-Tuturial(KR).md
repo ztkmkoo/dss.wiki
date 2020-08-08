@@ -63,7 +63,7 @@ Escape character is '^]'.
 
 2.2.1.a request 오브젝트 생성
 ``` java
-public static class MyServiceRequest implements Serializable {
+public class MyServiceRequest implements Serializable {
     private String name;
 
     public String getName() {
@@ -76,32 +76,32 @@ public static class MyServiceRequest implements Serializable {
 }
 ```
 
+
+2.2.1.b response 오브젝트 생성
+``` java
+public class MyServiceResponse implements DssRestServiceResponse {
+    private String result;
+
+    public String getResult() {
+        return result;
+    }
+
+    public void setResult(String result) {
+        this.result = result;
+    }
+}
+```
+
 2.2.1.c myService 생성
 
 ``` java
-public class MyService implements DssRestActorService {
-    public String getName() {
-        return "myService";
+public class MyService extends DssRestActorJsonService<MyServiceRequest> {
+    public MyService() {
+        super(new TypeReference<MyServiceRequest>() {}, "myService", "/my/service", DssRestMethodType.GET);
     }
 
-    public String getPath() {
-        return "/my/service";
-    }
-
-    public DssRestMethodType getMethodType() {
-        return DssRestMethodType.GET;
-    }
-
-    public DssRestContentInfo getConsume() {
-        return DssRestContentInfo.APPLICATION_JSON_UTF8;
-    }
-
-    public DssRestContentInfo getProduce() {
-        return DssRestContentInfo.APPLICATION_JSON_UTF8;
-    }
-
-    public DssRestServiceResponse handling(DssRestServiceActorCommandRequest commandRequest) {
-        final String myName = commandRequest.getContent();
+    protected DssRestServiceResponse handlingRequest(DssRestServiceRequest<MyServiceRequest> dssRestServiceRequest) {
+        final String myName = dssRestServiceRequest.getBody().getName();
         final MyServiceResponse response = new MyServiceResponse();
         response.setResult("My service is " + myName + " service");
         return response;

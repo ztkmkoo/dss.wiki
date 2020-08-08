@@ -61,6 +61,21 @@ Escape character is '^]'.
 
 서비스를 처리할 클래스를 생성합니다.
 
+2.2.1.a request 오브젝트 생성
+``` java
+public static class MyServiceRequest implements Serializable {
+    private String name;
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+}
+```
+
 2.2.1.a myService 생성
 
 ``` java

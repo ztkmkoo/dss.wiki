@@ -76,7 +76,7 @@ public static class MyServiceRequest implements Serializable {
 }
 ```
 
-2.2.1.a myService 생성
+2.2.1.c myService 생성
 
 ``` java
 public class MyService implements DssRestActorService {
@@ -109,39 +109,6 @@ public class MyService implements DssRestActorService {
 }
 ```
 
-2.2.1.b. yourService 생성
-
-``` java
-public class YourService implements DssRestActorService {
-    public String getName() {
-        return "yourService";
-    }
-
-    public String getPath() {
-        return "/your/service";
-    }
-
-    public DssRestMethodType getMethodType() {
-        return DssRestMethodType.POST;
-    }
-
-    public DssRestContentInfo getConsume() {
-        return DssRestContentInfo.APPLICATION_JSON_UTF8;
-    }
-
-    public DssRestContentInfo getProduce() {
-        return DssRestContentInfo.APPLICATION_JSON_UTF8;
-    }
-
-    public DssRestServiceResponse handling(DssRestServiceActorCommandRequest commandRequest) {
-        final String yourName = commandRequest.getContent();
-        final MyServiceResponse response = new MyServiceResponse();
-        response.setResult("Your service is " + yourName + " service");
-        return response;
-    }
-}
-```
-
 2.2.2 서버에 서비스 추가하기
 
 ``` java
@@ -151,8 +118,7 @@ public class Application {
         DssRestServer dssRestServer = new DssRestServer("127.0.0.1", 8181);
 
         dssRestServer
-                .addDssRestService(new MyService())
-                .addDssRestService(new YourService());
+                .addDssRestService(new MyService());
         dssRestServer.start();
     }
 }

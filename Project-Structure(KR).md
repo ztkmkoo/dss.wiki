@@ -2,7 +2,7 @@
 
 [[images/structure2.png]]
 
-![alternative text](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuNBAJrBGjLDmpCbCJbMmKiX8pSd9vt98pKi1IW80)
+![alternative text](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://github.com/ztkmkoo/dss/wiki/Test-UML)
 
 ```mermaid
 sequenceDiagram

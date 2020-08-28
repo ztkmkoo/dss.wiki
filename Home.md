@@ -1,7 +1,7 @@
 Welcome to the dss wiki!
 ## Index
 1. Project
-    - Project Structure
+    - [Project Structure](https://github.com/ztkmkoo/dss/wiki/Project-Structure)
     - Project Milestone
     - Code Style
 2. Tutorial

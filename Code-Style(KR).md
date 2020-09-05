@@ -21,99 +21,99 @@
     - tab
 3. 중괄호
     - K&R 스타일 사용
-    ``` java
-    int age = 10;
-    if (age > 10) {
-        for (int i = 0; i < 10; i++) {
-            age++;
+        ``` java
+        int age = 10;
+        if (age > 10) {
+            for (int i = 0; i < 10; i++) {
+                age++;
+            }
         }
-    }
-    ```
+        ```
     - 짧은 코드라도 중괄호를 생략하지 않음
-    ``` java
-    int age = 18;
-    if (age <= 10) {
-        return;
-    }
-    ```
+        ``` java
+        int age = 18;
+        if (age <= 10) {
+            return;
+        }
+        ```
 4. 일반 클래스 맴버 정렬 순서
 
     - 클래스 포맷
-    ``` java
-    class Foo {
-        // blank line           ....(1)
-        // static fields        ....(2)
-        // static initializer   ....(3)
-        // static methods       ....(4)
-        // instance fields      ....(5)
-        // constructors         ....(6)
-        // instance methods     ....(7)
-        // static inner class   ....(8)
-        // inner class          ....(9)
-    }
-    ```
-    	- 클래스를 정의할 때 한 줄을 띈다. (1)
+        ``` java
+        class Foo {
+            // blank line           ....(1)
+            // static fields        ....(2)
+            // static initializer   ....(3)
+            // static methods       ....(4)
+            // instance fields      ....(5)
+            // constructors         ....(6)
+            // instance methods     ....(7)
+            // static inner class   ....(8)
+            // inner class          ....(9)
+        }
+        ```
+    	- 클래스를 정의할 때 공백 라인을 둔다. (1)
     	- 정적 변수(2) > 정적 함수(3) > 변수(4) > 생성자(5) > 함수(6) > 정적 내부 클래스(7) > 내부 클래스(8) 순서로 정렬한다.
 
     - 클래스 필드와 함수
-    ``` java
-    public class Test {
-        // blank line
-        public static final String DEFAULT_NAME = "KEBRON";  // static variables
-        private static final int MAX_NUM = 100;
+        ``` java
+        public class Test {
+            // blank line ...(1)
+            public static final String DEFAULT_NAME = "KEBRON";  // static variables
+            private static final int MAX_NUM = 100;
 
-        private final String name; // variables
+            private final String name; // variables
 
-        // constructors
-        public Test(String name) {
-            this.name = name;
+            // constructors
+            public Test(String name) {
+                this.name = name;
+            }
+
+            // methods
+            public void do() {
+                doItPrivate();
+            }
+
+            private void doItPrivate() {
+                // do sth
+            }
         }
-
-        // methods
-        public void do() {
-            doItPrivate();
-        }
-
-        private void doItPrivate() {
-            // do sth
-        }
-    }
-    ```
-	- 변수 사이에 공백 라인을 두지 않는다.
-    - 각 영역과 함수 사이는 공백 라인을 둔다.
+        ```
+        - 변수 사이에 공백 라인을 두지 않는다.
+        - 각 영역과 함수 사이는 공백 라인을 둔다.
 
 5. 예외 케이스
-    1. implements Serializable 클래스
-    클래스와 serialVersionUID 변수 사이에 공백 라인(1) 이 없다.
-    ``` java
-    public class Object implements Serializable {
-        private static final long serialVersionUID = 6373259023479826730L; // no blank line.
-        private final Logger logger = LoggerFactory.getLogger(Object.class);;
-        ... skip
-    }
-    ```
-    만약 Logger가 있다면 SericalVersionUID 밑에 작성한다.
+    - implements Serializable 클래스
+        ``` java
+        public class Object implements Serializable {
+            private static final long serialVersionUID = 6373259023479826730L; // no blank line.
+            private final Logger logger = LoggerFactory.getLogger(Object.class);
+            ... skip
+        }
+        ```
+        - 클래스와 serialVersionUID 변수 사이에 공백 라인이 없다.
+        - 만약 Logger가 있다면 SericalVersionUID 밑에 작성한다.
 
-    2. logger 변수는 최상단에 위치한다.
-    ```java
-    public class ObjectWithLogger {
-		//blank line
-        private final Logger logger = LoggerFactory.getLogger(ObjectWithLogger.class);
-        private static final AtomicInteger handlerIndex = new AtomicInteger(0);
-        ...skip
-    }
-    ```
+    - logger 변수는 최상단에 위치한다.
+        ```java
+        public class ObjectWithLogger {
+            //blank line ...(1)
+            private final Logger logger = LoggerFactory.getLogger(ObjectWithLogger.class);
+            private static final AtomicInteger handlerIndex = new AtomicInteger(0);
+            ...skip
+        }
+        ```
 
 
 ### 네이밍
 
 1. 클래스 및 인터페이스 명
     - 파스칼 표기법
-    ``` java
-    public class TestObject {
-        // ~~~
-    }
-    ```
+        ``` java
+        public class TestObject {
+            // ~~~
+        }
+    	```
 2. 패키지명
     - 소문자만 사용
     - 명사만 사용
@@ -122,11 +122,11 @@
 3. 맴버 변수, 함수 등
     - 카멜 표기법
     - 상수등은 대문자를 활용한 스네이크 표기법(단, logger 는 예외)
-    ``` java
-    public class Apple {
+        ``` java
+        public class Apple {
 
-        private final Logger log = LoggerFactory.getLogger(Apple.class);
-        private static final int MAX_NUM = 100;
-        private int numberCount;
-    }
-    ```
+            private final Logger log = LoggerFactory.getLogger(Apple.class);
+            private static final int MAX_NUM = 100;
+            private int numberCount;
+        }
+        ```

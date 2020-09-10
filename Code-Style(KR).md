@@ -43,13 +43,12 @@
         class Foo {
             // blank line           ....(1)
             // static fields        ....(2)
-            // static initializer   ....(3)
-            // static methods       ....(4)
-            // instance fields      ....(5)
-            // constructors         ....(6)
-            // instance methods     ....(7)
-            // static inner class   ....(8)
-            // inner class          ....(9)
+            // static methods       ....(3)
+            // instance fields      ....(4)
+            // constructors         ....(5)
+            // instance methods     ....(6)
+            // static inner class   ....(7)
+            // inner class          ....(8)
         }
         ```
     	- 클래스를 정의할 때 공백 라인을 둔다. (1)

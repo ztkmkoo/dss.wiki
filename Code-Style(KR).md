@@ -91,7 +91,7 @@
             ... skip
         }
         ```
-        - 클래스와 serialVersionUID 변수 사이에 공백 라인이 없다.
+        - 클래스와 serialVersionUID 변수 사이에 공백 라인(1) 이 없다.
         - 만약 Logger가 있다면 SericalVersionUID 밑에 작성한다.
 
     - logger 변수는 최상단에 위치한다.

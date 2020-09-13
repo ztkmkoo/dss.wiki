@@ -1,2 +1,2 @@
-## 0.5.0 RELEAS
+## 0.5.0 RELEASE
 

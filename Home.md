@@ -5,6 +5,7 @@ Welcome to the dss wiki!
     - [Project Milestone](https://github.com/ztkmkoo/dss/wiki/Project-Milestone)
     - Code Style
 2. Tutorial
+    - [REST Tutorial](https://github.com/ztkmkoo/dss/wiki/Dss-REST-Tuturial)
 
 ## Other Languages
 - Korean: https://github.com/ztkmkoo/dss/wiki/Home(KR)

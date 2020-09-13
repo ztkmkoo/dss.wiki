@@ -8,3 +8,6 @@ Welcome to the dss wiki!
     - [코딩 스타일](https://github.com/ztkmkoo/dss/wiki/Code-Style(KR))
 2. 튜토리얼
     - [기본 튜토리얼](https://github.com/ztkmkoo/dss/wiki/Project-Tuturial(KR))
+
+## 다른 언어
+- 영어: https://github.com/ztkmkoo/dss/wiki/Home
